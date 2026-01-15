@@ -1,0 +1,61 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Ansible
+*.retry
+*.pyc
+__pycache__/
+*.log
+
+# Ansible Vault
+vault-password.txt
+*.vault
+
+# SSH Keys
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Secrets
+secrets/
+*.secret
+.env
+*.credentials
+
+# Cloud Credentials
+**/credentials
+**/.aws/
+**/.azure/
+**/.gcloud/
+service-account*.json
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Monitoring Data
+**/prometheus/data/
+**/grafana/data/
+**/loki/data/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Temp
+tmp/
+*.tmp
+*.bak
