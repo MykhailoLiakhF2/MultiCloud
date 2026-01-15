@@ -124,14 +124,14 @@ OS:       Ubuntu 24.04 LTS
 
 ```
 ┌─────────────────────────────────────────────────────┐
-│                  automation-node (10.0.0.3)                    │
+│                  automation-node (10.0.0.3)         │
 │                                                     │
-│  Terraform  ──→  Create infrastructure in clouds   │
-│  Ansible    ──→  Configure all servers             │
-│  kubectl    ──→  Manage K8s clusters (via VPN)     │
-│  Git        ──→  Infrastructure as Code            │
+│  Terraform  ──→  Create infrastructure in clouds    │
+│  Ansible    ──→  Configure all servers              │
+│  kubectl    ──→  Manage K8s clusters (via VPN)      │
+│  Git        ──→  Infrastructure as Code             │
 │                                                     │
-│  One Command = Multi-Cloud Deployment              │
+│  One Command = Multi-Cloud Deployment               │
 └─────────────────────────────────────────────────────┘
 ```
 
